@@ -1,0 +1,192 @@
+{
+  "key": "dev/clean/chain_203610128",
+  "role": "development",
+  "group": "chain_203610128",
+  "operations": [
+    {
+      "kind": "mul",
+      "arg": 2
+    },
+    {
+      "kind": "sub",
+      "arg": 8
+    },
+    {
+      "kind": "sub",
+      "arg": 1
+    },
+    {
+      "kind": "add",
+      "arg": 1
+    }
+  ],
+  "generated_text": "Step 2: 16 - 8 = 8\nStep 3: 8 - 1 = 7\nStep 4: 7 * 1 = 7\n\n",
+  "token_spans": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      19,
+      23
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      26,
+      27
+    ],
+    [
+      27,
+      28
+    ],
+    [
+      28,
+      30
+    ],
+    [
+      30,
+      31
+    ],
+    [
+      31,
+      32
+    ],
+    [
+      32,
+      34
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      35,
+      36
+    ],
+    [
+      36,
+      37
+    ],
+    [
+      37,
+      41
+    ],
+    [
+      41,
+      42
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      43,
+      44
+    ],
+    [
+      44,
+      45
+    ],
+    [
+      45,
+      46
+    ],
+    [
+      46,
+      48
+    ],
+    [
+      48,
+      49
+    ],
+    [
+      49,
+      50
+    ],
+    [
+      50,
+      52
+    ],
+    [
+      52,
+      53
+    ],
+    [
+      53,
+      54
+    ],
+    [
+      54,
+      56
+    ]
+  ],
+  "end": 39,
+  "prompt": "Example with different numbers:\nStart with 4.\nOperation 1: add 3.\nOperation 2: if the result so far is greater than 9, multiply by 2; otherwise subtract 1.\nOperation 3: if the result so far is at most 10, add 4; otherwise multiply by 3.\nStep 1: 4 + 3 = 7\nStep 2: 7 > 9 is false, so 7 - 1 = 6\nStep 3: 6 <= 10 is true, so 6 + 4 = 10\n\nNow the actual task:\nFollow the operations exactly. Reference code (not part of the calculation): 8510.\nStart with 8.\nOperation 1: multiply by 2.\nOperation 2: subtract 8.\nOperation 3: subtract 1.\nOperation 4: add 1.\nFor each operation k, write one line \"Step k: <current value> <+, - or *> <number> = <result>\", using the result of the previous line as the current value. For an \"if\" operation, first write the comparison with \">\" for \"greater than\" or \"<=\" for \"at most\", say whether it is true or false, then the operation you apply: \"Step k: <current value> > <number> is true, so <current value> <+, - or *> <number> = <result>\". Write only those lines.",
+  "prefill": "Step 1: 8 * 2 = 16\n",
+  "prompt_status": "Raw user prompt plus assistant prefill are separate; live demo formats the chat template before capture",
+  "scientific_status": "Genuine exposed development example, not held-out evidence",
+  "source_sha256": "f4f09154fe616fecaf9b464f43a274e4e340cb45aae520e8e964bceff3a9edcc"
+}

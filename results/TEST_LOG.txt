@@ -1,0 +1,23 @@
+test_alarm_and_completion (test_core.CoreTests.test_alarm_and_completion) ... ok
+test_dynamic_larger_qwen_dimensions (test_core.CoreTests.test_dynamic_larger_qwen_dimensions) ... ok
+test_feature_values (test_core.CoreTests.test_feature_values) ... ok
+test_future_state_causality (test_core.CoreTests.test_future_state_causality) ... ok
+test_genuine_ensemble_causal_and_deterministic (test_core.CoreTests.test_genuine_ensemble_causal_and_deterministic) ... ok
+test_group_calibration (test_core.CoreTests.test_group_calibration) ... ok
+test_groups_and_repair_spoils (test_core.CoreTests.test_groups_and_repair_spoils) ... ok
+test_head_order_dimension (test_core.CoreTests.test_head_order_dimension) ... ok
+test_no_boundary_on_unfinished_line (test_core.CoreTests.test_no_boundary_on_unfinished_line) ... ok
+test_operation_guard_not_exact (test_core.CoreTests.test_operation_guard_not_exact) ... ok
+test_original_weights_reject_bigger_model (test_core.CoreTests.test_original_weights_reject_bigger_model) ... ok
+test_prior_padding (test_core.CoreTests.test_prior_padding) ... ok
+test_roles_and_overlap (test_core.CoreTests.test_roles_and_overlap) ... ok
+test_token_regions_ignore_example_duplicates (test_core.CoreTests.test_token_regions_ignore_example_duplicates) ... ok
+test_larger_feature_width_training (test_optional_torch.TorchTests.test_larger_feature_width_training) ... skipped 'PyTorch extra not installed'
+test_original_detector_torch_parity (test_optional_torch.TorchTests.test_original_detector_torch_parity) ... skipped 'PyTorch extra not installed'
+test_all48_original_development_boundaries (test_reference_parity.OriginalParityTests.test_all48_original_development_boundaries) ... ok
+test_original_feature_function (test_reference_parity.OriginalParityTests.test_original_feature_function) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.137s
+
+OK (skipped=2)

@@ -1,0 +1,7 @@
+{
+  "study": "eight_step",
+  "mode": "archived_endpoint_reproduction",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "nominal_target": 0.01,
+  "command": "python scripts/reproduce_tables.py --study eight_step"
+}

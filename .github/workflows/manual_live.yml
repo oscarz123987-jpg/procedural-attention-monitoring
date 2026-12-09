@@ -1,0 +1,22 @@
+name: Manual pinned live replay
+on:
+  workflow_dispatch:
+    inputs:
+      model_path:
+        description: 'Pinned Qwen0.5B model directory already installed on the trusted GPU runner'
+        required: true
+        type: string
+jobs:
+  live:
+    runs-on: [self-hosted, gpu]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[live]'
+      - run: python scripts/check_torch_parity.py
+      - name: Explicit pinned-model replay without download
+        env:
+          MODEL_PATH: ${{ inputs.model_path }}
+        run: python scripts/run_demo.py --live --device cuda --model-path "$MODEL_PATH"

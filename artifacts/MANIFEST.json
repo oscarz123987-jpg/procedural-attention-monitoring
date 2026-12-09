@@ -1,0 +1,962 @@
+[
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_fit/routing_f0.pt",
+    "original_sha256": "156529f3d6f02fc6a9e18dab12b2ed1b1161c9ee3161fac2f4bea4700f7b30f1",
+    "export": "artifacts/routing_s7_f0.npz",
+    "export_sha256": "0202d25460a85433fb872b07433b583dbdf8f1f26d8759b7fc123b52008e2c79",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s7_f0.pt",
+    "original_sha256": "d5d3435bcb87324f059d3ff2c59eca88cd21fb2f6a5ec1370b91f8a03b8e8ba9",
+    "export": "artifacts/probe_s7_f0.npz",
+    "export_sha256": "624635267e1a362a25dbd0e19d6f6b5b96889d9a4a48272906cfd551548cd3df",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_fit/routing_f1.pt",
+    "original_sha256": "18051b421aa00da0f50574672c428fabaa69bbc54d0318348fd4e99257e30c33",
+    "export": "artifacts/routing_s7_f1.npz",
+    "export_sha256": "5b5b1a5a3f90f0152ddc32722d28dc035978cbaaec68e38ecad221903f42196d",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s7_f1.pt",
+    "original_sha256": "3e51c32e30d41f63130a9834bcff377e5f82b78c88a71ae563c9a9e3381f7f88",
+    "export": "artifacts/probe_s7_f1.npz",
+    "export_sha256": "d5ab4a9ca779bb70b4a093120b4c2c99b2032bf5e841cde42dce282436097433",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_fit/routing_f2.pt",
+    "original_sha256": "b97a0a684f50edb345c6c92eb1cc1f2a8186923822911c78bdf5b15bcc10121b",
+    "export": "artifacts/routing_s7_f2.npz",
+    "export_sha256": "63365062cd6fb811153d4de59dbcb36077cb5d92e5f8b91c6f397a854515c522",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s7_f2.pt",
+    "original_sha256": "ba0cae3f22b7421e3f8ad51982ea3819a0171df957d5c32a5fade96bdd93bae0",
+    "export": "artifacts/probe_s7_f2.npz",
+    "export_sha256": "988b74511c508d73a10297b706c11528874d517309aaca3cc363a10e05fc21a0",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_fit/routing_f3.pt",
+    "original_sha256": "8b20525d6a5dec5d27446875cdadc8c30a08d1d33a12e6ce77e7220801bceae3",
+    "export": "artifacts/routing_s7_f3.npz",
+    "export_sha256": "6088c82786924ceecd01f333b09edfc36f7abdba9ca895eee419aa4ed4b42e9c",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s7_f3.pt",
+    "original_sha256": "a54b3f966bbab35247cffd1a5ac883bb221d5e61b3461b168bc5757d294aeb09",
+    "export": "artifacts/probe_s7_f3.npz",
+    "export_sha256": "b445e5302dc949933f8c0a9f11fee0280cd7932e086a680eb0361c5ffd940210",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_fit/routing_f4.pt",
+    "original_sha256": "5dbaa4fb56cfddfc76bec0c2c5f487b7a23ee1552a805b26ab50711967690cc7",
+    "export": "artifacts/routing_s7_f4.npz",
+    "export_sha256": "c954cadbbed96f74105be3fdb4651c1f5686b422b33b709d39166b795e564df8",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s7_f4.pt",
+    "original_sha256": "2160f081293cd96c2cc6306d8c6fcbb19bf457549f40cae664afac0e83508027",
+    "export": "artifacts/probe_s7_f4.npz",
+    "export_sha256": "fad3cd5943012a99aa8081a02e7798ceb72c15d3e237382434f3719cd47562d2",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s42/routing_f0.pt",
+    "original_sha256": "6f592ab52a6dfc93569a23ed3c41ad9fe78c6fcacc6807acdd977e64ae3b5226",
+    "export": "artifacts/routing_s42_f0.npz",
+    "export_sha256": "0db7fe8338e1f9dfc89a2ef6cd0fd9f16966b7ae6e636786ce380926d47ff03f",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s42_f0.pt",
+    "original_sha256": "1789c525759428d9a751af1f3f95798e453a3af1bf993e56f730c0a7c1b529c3",
+    "export": "artifacts/probe_s42_f0.npz",
+    "export_sha256": "9378ce90b84fa5e8557de2c2156018eb45e79ae1a536b62612c9304dc5022c7f",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s42/routing_f1.pt",
+    "original_sha256": "b68762dc4da54cc851ab1cae31cab55a2230198b5e683e17abc782492cb5d248",
+    "export": "artifacts/routing_s42_f1.npz",
+    "export_sha256": "9fdd5e1b679612d38d5833d873d54f7a0f435a848d5d8632edc352bcc4389119",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s42_f1.pt",
+    "original_sha256": "f03a925cb61c0347569008addfec47ee732da3461cd13735f6279e94da7d6972",
+    "export": "artifacts/probe_s42_f1.npz",
+    "export_sha256": "5f114781659e58b422365d9467706f5b74974655fa7028b185eea6df92573d47",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s42/routing_f2.pt",
+    "original_sha256": "9b78a6a2457f5677802225ede4ea4ae21f8884d4cd30079fbd3de7c1d9184286",
+    "export": "artifacts/routing_s42_f2.npz",
+    "export_sha256": "b6ad73904a18392c90d0d35459c91f420f4a1f4c0467cbcf9403c2d8f9579a4b",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s42_f2.pt",
+    "original_sha256": "82517fce9a40af3af54ba5d8c6ef5edbd5bc27ad24635ae1a30330c44c3328f8",
+    "export": "artifacts/probe_s42_f2.npz",
+    "export_sha256": "8f1420b9a18fbc19382150670674b0b5c30de4dd7cb671e5c82a639c90f81098",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s42/routing_f3.pt",
+    "original_sha256": "940942014c3105d981efeb4dcf953362366dd0cc2b317bde686da21716a9c9f9",
+    "export": "artifacts/routing_s42_f3.npz",
+    "export_sha256": "28e38eb45abff335820e938ff570c3dee902914e496ccc779644d397be66ad4c",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s42_f3.pt",
+    "original_sha256": "42d59276997be2ea48ee1dca87dbfb64afd3a111f513676b0cf28e27f7dd0fcf",
+    "export": "artifacts/probe_s42_f3.npz",
+    "export_sha256": "acb97aa8cb7b1d5d1d2493a0e0265ec88d8275c7a12978be074f4227ccee0b48",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s42/routing_f4.pt",
+    "original_sha256": "925e3e301f2c21b129997cdec6b8cae503008edc9de69c347334220094aa44cc",
+    "export": "artifacts/routing_s42_f4.npz",
+    "export_sha256": "1be8662d376155b21b3db7febf510e7bdee3224ce9d6a2bfed985f49ead154c2",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s42_f4.pt",
+    "original_sha256": "4d18545491a85ca75d233fbc5066877fe85aa405f0f47ba39b49752df4d81dbd",
+    "export": "artifacts/probe_s42_f4.npz",
+    "export_sha256": "fa3de4ccc618760dd7f77169f378b890203a32d2c07d67a6f64159ee77c46f6a",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s137/routing_f0.pt",
+    "original_sha256": "d28e100762d5d3c2e6c6f0f106e5b298ef863f8894fdcc9788560f55f8603e0d",
+    "export": "artifacts/routing_s137_f0.npz",
+    "export_sha256": "6b338852e483aecd3b3083781976c9f002f22b7b99ff6e474ee41003aedd57b4",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s137_f0.pt",
+    "original_sha256": "41d149f711f065c401e4e6e6426bf38a5e7dd60fed9fa227d4f029ff4d5cea24",
+    "export": "artifacts/probe_s137_f0.npz",
+    "export_sha256": "6a5165ff713443b619c320bcd1b601a86c172e4f8a05983e7c20d0547a7e972d",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s137/routing_f1.pt",
+    "original_sha256": "fdd7ef8b95f970367ad2d3463b7291e97c21db70f8eb6734e128677ae0727c86",
+    "export": "artifacts/routing_s137_f1.npz",
+    "export_sha256": "fbb4994dea48b178e206ed747fdbfbfc1a1f66d7ab25a4c1b83858ef4ee7968b",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s137_f1.pt",
+    "original_sha256": "95f6c4ef3fd7d22bfd5405d76db410ecc110d3d0df8f255f965fcb42df5817c7",
+    "export": "artifacts/probe_s137_f1.npz",
+    "export_sha256": "e2f802526efd98f1ae9ae82241091077c18cb40ac640df3a0f9dcdc3a3b3dd1a",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s137/routing_f2.pt",
+    "original_sha256": "a49e7a84860477c86cbf6d7f81d14c3305c0add0ada71d161efb03c7d52f3712",
+    "export": "artifacts/routing_s137_f2.npz",
+    "export_sha256": "61abefdb84d8f24bbfb155ef6f26c7498d6d24c7590d879ebf91d776b082b082",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s137_f2.pt",
+    "original_sha256": "4e5679712f0bc145a12795a712a03652919f7a77fedc7f479ded8ac81bdf947c",
+    "export": "artifacts/probe_s137_f2.npz",
+    "export_sha256": "10f386162a159198b2975273f96591f8a831d316cc1221ca7614e0e1396a66c8",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s137/routing_f3.pt",
+    "original_sha256": "ed8d7e00ff5613c2d29e09c12718caff09c90bc588de0908c142583a853e2fc7",
+    "export": "artifacts/routing_s137_f3.npz",
+    "export_sha256": "bce3b9670296c5745c18ba3d47c2f0e8581deb62ccd0ce2b499551a12bd1e7a1",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s137_f3.pt",
+    "original_sha256": "253d3385190320a481d92e4abde26a2b79c776347820ac2a0cf0aee3ffadb9ea",
+    "export": "artifacts/probe_s137_f3.npz",
+    "export_sha256": "c0b08c2342f491db0be36d896cbd93303332eae5c8b41803817ba5d69e88450d",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/attention_provenance_fp32_robustness_s137/routing_f4.pt",
+    "original_sha256": "cf989ac52ed3731f5bd5ff63b4a4cfb2b1b7c54c06712184086414c172170e32",
+    "export": "artifacts/routing_s137_f4.npz",
+    "export_sha256": "f48f04a15337f0e0879a7fc5afc12e3d329e02e829be98758a9e703ca7fa61fa",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/temporal_B_fresh/residual_diagnostic/baseline_s137_f4.pt",
+    "original_sha256": "f74610325ab0df95a3eacf3bef7478d8088fcddb7168c72833605285e85f3a25",
+    "export": "artifacts/probe_s137_f4.npz",
+    "export_sha256": "c09417d863560d78d5fd69b8077309ad5593f30a757ff2478ee39127a2f3bb9d",
+    "tensors": {
+      "mlp.0.weight": [
+        64,
+        2688
+      ],
+      "mlp.0.bias": [
+        64
+      ],
+      "mlp.2.weight": [
+        2,
+        64
+      ],
+      "mlp.2.bias": [
+        2
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s7_f0.pt",
+    "original_sha256": "e077b004c6bf708dbf13a97f7bc4aca247290b2ffee6711e855d469a07f7e15e",
+    "export": "artifacts/lookback_s7_f0.npz",
+    "export_sha256": "4354a46555262b8f45092e7b42d1550b09a19ba2205033ec73144eeb7075158d",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s7_f1.pt",
+    "original_sha256": "ff132595781481a14a162e73be81330a21decec766966401342cffbbdc7d08b4",
+    "export": "artifacts/lookback_s7_f1.npz",
+    "export_sha256": "c19172a3ee7c70339f7305b70c16133539eb969cf40caa456a528450eb2f25c8",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s7_f2.pt",
+    "original_sha256": "d15e7ecf75d236ec017d55e44c8e9adb138203dc39c3b04a81b16973ea9a9883",
+    "export": "artifacts/lookback_s7_f2.npz",
+    "export_sha256": "3de69711374c79f8ef81dd11abf40de2daf4b03a208275abeb8056eddf3acf92",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s7_f3.pt",
+    "original_sha256": "1162a44638277adce6aff81fdfe897e94047d8cf82b0555c1c84408d76776647",
+    "export": "artifacts/lookback_s7_f3.npz",
+    "export_sha256": "f1a8b3684c94a83d48dea353f9bc49c5c1153028146e0d627e084aab56730e01",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s7_f4.pt",
+    "original_sha256": "c5553cf816fe02a225de42477efe8efa3e7d20896c045f4292f334a7424e1d62",
+    "export": "artifacts/lookback_s7_f4.npz",
+    "export_sha256": "43034d58d69671ee9908b76416f51e4fb929ce31bdb8ed1867b42fca0e374e63",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s42_f0.pt",
+    "original_sha256": "933b7dff841d638be1b7b8b17fa99ff11534d6f6933dae14b6dc6b01d5cf8989",
+    "export": "artifacts/lookback_s42_f0.npz",
+    "export_sha256": "15841f1be5d7efbab73b6644f810b765b6eb068730a3fa2744345a5c17cbbab3",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s42_f1.pt",
+    "original_sha256": "cb7f8692dc559095141c7d1539389ae3a1f531dee1ee08f65f0a97afdcb17842",
+    "export": "artifacts/lookback_s42_f1.npz",
+    "export_sha256": "0e8462c2cad784aaf34b2adf2de240d146568c528b6adba58977ce7ac5c56d58",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s42_f2.pt",
+    "original_sha256": "98e23ddbf073588e3f81fee0f57fb26ee02eb1e77e4f3a9d30b96312de29de02",
+    "export": "artifacts/lookback_s42_f2.npz",
+    "export_sha256": "c561deb80725813769a37718baadc6727546d16fd6e3f186828fb3e250cfce7d",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s42_f3.pt",
+    "original_sha256": "f39657d01835de64f4e5f6d11af9b195e92c7eea97acbc498f0d7bf16935a285",
+    "export": "artifacts/lookback_s42_f3.npz",
+    "export_sha256": "ed263d9a9bfb861c44766f89abe2067aa4ab6a93ec114a7c4bcba763b665e2ec",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s42_f4.pt",
+    "original_sha256": "c6846c8c839aa1b44e590a1eab055e50cf128e45b2c4910c4f4451826c538ad1",
+    "export": "artifacts/lookback_s42_f4.npz",
+    "export_sha256": "43819407d0b9522e4b9de2afbb55207b1ac7a0329758a410c93c528c4d05ff3c",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s137_f0.pt",
+    "original_sha256": "b04e480455598416c80527c9647176209085f2ccfcff4babe77a0bf16e779776",
+    "export": "artifacts/lookback_s137_f0.npz",
+    "export_sha256": "c08f65dc356df66a027d4d1d1870ea9a1ce27df5911eb431fbbe1b71aa82a5e2",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s137_f1.pt",
+    "original_sha256": "24e02f7aa3fb1288a7ab7b4ae9f76ea7d1f9bdd3f60930f8dc6e21bd64266963",
+    "export": "artifacts/lookback_s137_f1.npz",
+    "export_sha256": "6dc85aa1ef0776ae99abca36d96da31e54189ee17fcf0d2a5c26210b0545261d",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s137_f2.pt",
+    "original_sha256": "9ddc9c174190c60f50ddd89faeed850b95f3420d431cc2bae5c7c5f514a50fe7",
+    "export": "artifacts/lookback_s137_f2.npz",
+    "export_sha256": "1cdf29151964f9745ace4256e6c9c4fa1026985b59dc8fad4f02db55020fda69",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s137_f3.pt",
+    "original_sha256": "a877e9cc6ab94917606e5ae31217d0b55feb44a3e322afc52108353764a83751",
+    "export": "artifacts/lookback_s137_f3.npz",
+    "export_sha256": "2217829507fc22ad3af69f4027027d3750eefa4ed03a430c3addd847193d63e0",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  },
+  {
+    "original": "detector_integration/multistep/bench_runs/v3L1_greedy/followup/lookback_heads/s137_f4.pt",
+    "original_sha256": "82f2bb23611b3e2209001de1a923945325fa1e4c3d81c6c219d69a322c415f36",
+    "export": "artifacts/lookback_s137_f4.npz",
+    "export_sha256": "f84c59e7ccb2e971685577b40f99bc4276952976f050c85935e69e8b1c2d4411",
+    "tensors": {
+      "state.head.weight": [
+        1,
+        353
+      ],
+      "state.head.bias": [
+        1
+      ],
+      "mean": [
+        353
+      ],
+      "scale": [
+        353
+      ]
+    }
+  }
+]

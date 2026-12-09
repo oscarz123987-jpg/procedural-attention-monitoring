@@ -1,0 +1,25 @@
+{
+  "six_step": {
+    "wrong": 279,
+    "checker_caught": 222,
+    "hybrid_caught": 270,
+    "checker_false_alarm_groups": 1,
+    "hybrid_false_alarm_groups": 2,
+    "negative_groups": 170
+  },
+  "eight_step": {
+    "wrong": 358,
+    "routing_caught": 130,
+    "lookback_caught": 51,
+    "routing_false_alarm_groups": 1,
+    "lookback_false_alarm_groups": 1,
+    "negative_groups": 132
+  },
+  "repair": {
+    "calls": 240,
+    "routing_net_fixes": 53,
+    "lookback_net_fixes": 54,
+    "probe_net_fixes": 37
+  },
+  "status": "Historical reported counts; independently recount via reproduce_tables.py. Not new inference."
+}

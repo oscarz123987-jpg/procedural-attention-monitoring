@@ -1,0 +1,7 @@
+{
+  "study": "six_step",
+  "mode": "archived_endpoint_reproduction",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "nominal_target": 0.05,
+  "command": "python scripts/reproduce_tables.py --study six_step"
+}

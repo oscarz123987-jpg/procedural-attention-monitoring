@@ -1,0 +1,12 @@
+[
+  {
+    "notebook": "02_VERIFY_ARCHIVED_RESULTS.ipynb",
+    "cpu_cells_executed": true,
+    "passed": true
+  },
+  {
+    "notebook": "03_PRM_COMPARISON.ipynb",
+    "cpu_cells_executed": true,
+    "passed": true
+  }
+]

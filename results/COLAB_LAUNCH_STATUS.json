@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "live_notebook": "notebooks/01_LIVE_DETECTOR_COLAB.ipynb",
+  "cpu_notebook": "notebooks/02_VERIFY_ARCHIVED_RESULTS.ipynb",
+  "prm_audit_notebook": "notebooks/03_PRM_COMPARISON.ipynb",
+  "self_contained": true,
+  "github_url_required": false,
+  "cpu_notebooks_executed_successfully": true,
+  "gpu_run_verified": false,
+  "under_five_minutes_measured": false,
+  "known_error_cached_trigger": 41,
+  "known_error_cached_checker_trigger": 48,
+  "correct_example_cached_trigger": null,
+  "examples_selected_demonstrations_not_evaluation": true,
+  "primary_prm_result": "No detection improvement at5%calibration budget:241versus238",
+  "existing_larger_qwen_notebook_preserved": true
+}

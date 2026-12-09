@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "state": "Prepared for user-authorized L4/A100 Colab run",
+  "models": [
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "new_pretrained_model_runs": 0,
+  "lightweight_tests_passed": 25,
+  "torch_dependent_tests_not_run_locally": 2,
+  "synthetic_report_branches_checked": 2,
+  "notebook_payload_integrity_checked": true,
+  "existing_reserved_data_included": false,
+  "training_and_calibration_separate_per_model": true,
+  "test_selected_thresholds": false,
+  "notebook": "notebooks/Larger_Qwen_Independent_Evaluation.ipynb",
+  "frozen_protocol": "experiments/larger_qwen/PROTOCOL.json",
+  "required_user_action": "Run the self-contained notebook on L4/A100 and return Larger_Qwen_Independent_Results.zip",
+  "local_resource_reason": "Approximately2.6GiB free disk; no suitable GPU attached"
+}

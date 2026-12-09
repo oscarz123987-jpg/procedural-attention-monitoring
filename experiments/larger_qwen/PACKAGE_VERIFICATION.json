@@ -1,0 +1,9 @@
+{
+  "asset_files": 22,
+  "package_bytes": 47950,
+  "package_sha256": "e19edbb08dc25d4048dbf19e7744f8303ee78f1f7a7e01eb215fd48853928927",
+  "notebook": "notebooks/Larger_Qwen_Independent_Evaluation.ipynb",
+  "new_pretrained_model_runs": 0,
+  "existing_reserved_data_included": false,
+  "python_and_notebook_syntax_passed": true
+}

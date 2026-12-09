@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "state": "Private local release candidate",
+  "original_checkpoint_hashes_verified": 45,
+  "engineering_tests_passed": 20,
+  "optional_tests_skipped": 2,
+  "archived_endpoint_reproduction": true,
+  "genuine_cached_demo": true,
+  "original_feature_function_fixture_parity": true,
+  "original_boundary_parity": "48/48development traces",
+  "larger_qwen_interfaces": "Implemented; target-specific capture,15-pair training, separate calibration/evaluation, generic and adapted-Lookback comparator views",
+  "larger_qwen_live_validated": false,
+  "new_base_model_downloads": 0,
+  "new_model_inference_calls": 0,
+  "new_reserved_examples_opened": false,
+  "remote_published": false,
+  "remaining": [
+    "Torch arithmetic parity",
+    "Clean live pinned-model replay",
+    "Actual larger-model qualification",
+    "Clean optional-dependency install",
+    "License and manuscript-sharing review"
+  ],
+  "repository_entry_point": "Live Colab notebook, CPU reproduction fallback",
+  "self_contained_launch_notebooks": 3,
+  "cpu_notebook_execution_verified": true,
+  "clean_colab_live_run_verified": false,
+  "github_remote_configured": false
+}

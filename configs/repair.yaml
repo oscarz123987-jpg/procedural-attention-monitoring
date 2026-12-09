@@ -1,0 +1,7 @@
+{
+  "study": "repair",
+  "mode": "archived_endpoint_reproduction",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "nominal_target": null,
+  "command": "python scripts/reproduce_tables.py --study repair"
+}

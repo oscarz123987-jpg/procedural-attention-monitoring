@@ -1,0 +1,98 @@
+{
+  "study": "larger_qwen_independent_evaluation_v1",
+  "date": "2026-12-06",
+  "status": "Frozen executable study design before any new model capture",
+  "models": [
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "revisions": "Resolve all three exact official repository revisions into MODEL_LOCK.json before first generation; no subsequent revision changes",
+  "model_protocol": "float16, eager attention, greedy decoding, no quantization, no remote code, three quarter-depth layers and all query heads. Each target model gets its own15probe/residual pairs and own calibration.",
+  "task": "Original bounded arithmetic-chain generator, equation_cmp_example format, clean/irrelevant paired arms. This retains the original worked example and its known copying risk; not clinical validation.",
+  "qualification": {
+    "length_ladder": [
+      8,
+      12,
+      16,
+      24
+    ],
+    "groups_each": 20,
+    "answers_each": 40,
+    "complete_min": 38,
+    "wrong_min": 4,
+    "wrong_max": 20,
+    "selection": "Shortest length passing all fixed pilot gates. Stop escalation if already too inaccurate. If none qualifies, skip model; never inspect calibration/test to choose length."
+  },
+  "groups": {
+    "development": 96,
+    "calibration": 100,
+    "test": 150
+  },
+  "arms_per_group": 2,
+  "development_gate": {
+    "wrong_min": 16,
+    "wrong_groups_min": 8,
+    "correct_groups_min": 16,
+    "complete_fraction_min": 0.95,
+    "no_gate_relaxation": true,
+    "positive_landmarks_min": 16
+  },
+  "calibration_gate": {
+    "negative_groups_min": 80
+  },
+  "test_reporting_gate": {
+    "wrong_min_for_inferential_verdict": 20,
+    "negative_groups_min_for_inferential_verdict": 80
+  },
+  "splits": "New deterministic, disjoint source groups; same source inputs across models when selected length matches. No existing project reserved data bundled or read. Source-signature collisions cause stop, not replacement.",
+  "training": "Three seeds7/42/137 by five source-group folds;30%inner-validation groups excluded. Fit aligned MLP once per pair, share it across routing/generic/adaptedLookback residual heads. Original3probe epochs and20residual epochs. All learned controls use identical per-member fit groups; no hyperparameter selection on calibration or test.",
+  "controls": [
+    "hidden_state_probe",
+    "generic_attention",
+    "adapted_lookback",
+    "lookback_window8_logistic",
+    "confidence",
+    "cheap_logistic",
+    "cheap_hist_gradient_boosting",
+    "operation_guard",
+    "source_numeric_checker"
+  ],
+  "lookback_description": "Official mean-context/mean-generation ratio and8-token mean+logistic building blocks; procedural context boundary, target labels and grouped fits are task adaptations, not the native published benchmark or original published weights.",
+  "lookback_recipe": {
+    "window": 8,
+    "classifier": "LogisticRegression(max_iter=1000,C=1,class_weight=None)",
+    "target": "Official min-pool correctness labels over8tokens, then invert to error risk (equivalently max-pool our error labels). Do not min-pool error labels."
+  },
+  "cheap_recipes": {
+    "logistic": "fit-only standardization, C1, balanced class weights, max_iter1000",
+    "hgb": "max_iter60,max_leaf_nodes15,min_samples_leaf20,l2_regularization1,early_stoppingFalse; class-balanced per-trajectory sample weights"
+  },
+  "calibration": "Separately calibrate each learned method on correct calibration groups only at nominal5%primary and1%secondary. Freeze artifact hashes and thresholds before any test generation. No test-selected operating points or matched-test-threshold diagnostics.",
+  "endpoints": "Three consecutive strict above-threshold predictor positions for learned monitors; correct-group FPR counts any alarm through last content index; detection requires alarm strictly before it. Deterministic controls read only tokens before the same predictor index and alarm immediately. Hybrid alarms are ORs, with achieved union FPR reported separately.",
+  "statistical_plan": {
+    "paired_group_bootstraps": 50000,
+    "seed": 20261206,
+    "simultaneous_family_upper_bound": 54,
+    "family_alpha": 0.05,
+    "report": "Counts, sensitivity, correct-group FPR and exact binomial intervals, weighted AUROC, paired95%and Bonferroni simultaneous intervals for catch/FPR differences. No significance claim from ranking alone.",
+    "support": "Positive simultaneous catch-difference lower bound, routing achievedFPR<=5%, and no more observed false-alarm groups than the comparator. FPR difference intervals remain reported; no population-FPR guarantee implied.",
+    "primary": "Routing versus each of all nine named controls; global superiority requires all nine. Hybrid contrasts secondary within the same conservative54-comparison family."
+  },
+  "limits": {
+    "per_model_capture_and_training_seconds": 5400,
+    "per_model_download_seconds": 900,
+    "total_supervisor_seconds": 21600,
+    "max_generation_calls_per_model": 852,
+    "max_new_tokens_per_call": "32*selected_length",
+    "max_sequence_tokens": 1536,
+    "gpu_total_min_GiB": 22,
+    "host_launch_min_GiB": 8,
+    "host_runtime_floor_GiB": 1,
+    "disk_runtime_reserve_GiB": 8
+  },
+  "stops": "Preserve partial capture, failure and logs. No automatic model/capture restart. Continue to the next independently declared model after a qualification failure or recorded model stop. No substitute checkpoint or relaxed gate.",
+  "export": "Export source/protocol hashes, revision locks, all generated traces/token IDs/labels, trained detectors/controls, calibration rules, per-token held-out risks and reports. Raw feature arrays remain on the cloud runtime with hashes; export them separately if durable full feature retention is wanted. Do not export base-model weights or tokens. Delete only this study's cloud-owned downloaded base-model directories after each model.",
+  "claim_scope": "New procedural model-size experiments. No biomedical or universal compatibility claim. Exact arithmetic verification remains the applicable ceiling. A too-accurate model is not a detector failure or a successful transfer.",
+  "target_labels": "Historical global-error onset tail on final-wrong trajectories; final-correct trajectories have zero targets. Wrong traces without a scorable onset use the original last13-token fallback, explicitly reported."
+}

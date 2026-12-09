@@ -1,0 +1,285 @@
+{
+  "passed": true,
+  "scope": "Endpoint reproduction from original recorded predictions, not live inference",
+  "results": {
+    "six_step": {
+      "baseline": {
+        "incorrect_trajectories": 279,
+        "caught": 93,
+        "detection": 0.3333333333333333,
+        "negative_groups": 170,
+        "false_alarm_groups": 9,
+        "observed_group_fpr": 0.052941176470588235,
+        "auroc": 0.7899708572002814
+      },
+      "routing": {
+        "incorrect_trajectories": 279,
+        "caught": 147,
+        "detection": 0.5268817204301075,
+        "negative_groups": 170,
+        "false_alarm_groups": 1,
+        "observed_group_fpr": 0.0058823529411764705,
+        "auroc": 0.8949184336582588
+      },
+      "lookback": {
+        "incorrect_trajectories": 279,
+        "caught": 161,
+        "detection": 0.5770609318996416,
+        "negative_groups": 170,
+        "false_alarm_groups": 10,
+        "observed_group_fpr": 0.058823529411764705,
+        "auroc": 0.8271195524737882
+      },
+      "guard": {
+        "incorrect_trajectories": 279,
+        "caught": 222,
+        "detection": 0.7956989247311828,
+        "negative_groups": 170,
+        "false_alarm_groups": 1,
+        "observed_group_fpr": 0.0058823529411764705,
+        "auroc": 0.8962918299668375
+      },
+      "routing+guard": {
+        "incorrect_trajectories": 279,
+        "caught": 270,
+        "detection": 0.967741935483871,
+        "negative_groups": 170,
+        "false_alarm_groups": 2,
+        "observed_group_fpr": 0.011764705882352941,
+        "auroc": 0.8949184336582588
+      },
+      "recompute": {
+        "incorrect_trajectories": 279,
+        "caught": 278,
+        "detection": 0.996415770609319,
+        "negative_groups": 170,
+        "false_alarm_groups": 1,
+        "observed_group_fpr": 0.0058823529411764705,
+        "auroc": 0.8949184336582588
+      },
+      "paired_intervals": {
+        "routing_plus_guard_minus_guard": [
+          0.11635309617918313,
+          0.23444331469242496
+        ]
+      }
+    },
+    "eight_step": {
+      "baseline": {
+        "incorrect_trajectories": 358,
+        "caught": 52,
+        "detection": 0.1452513966480447,
+        "negative_groups": 132,
+        "false_alarm_groups": 1,
+        "observed_group_fpr": 0.007575757575757576,
+        "auroc": 0.7295696938916848
+      },
+      "routing": {
+        "incorrect_trajectories": 358,
+        "caught": 130,
+        "detection": 0.36312849162011174,
+        "negative_groups": 132,
+        "false_alarm_groups": 1,
+        "observed_group_fpr": 0.007575757575757576,
+        "auroc": 0.8380580820905859
+      },
+      "lookback": {
+        "incorrect_trajectories": 358,
+        "caught": 51,
+        "detection": 0.1424581005586592,
+        "negative_groups": 132,
+        "false_alarm_groups": 1,
+        "observed_group_fpr": 0.007575757575757576,
+        "auroc": 0.7819613093863983
+      },
+      "paired_intervals": {
+        "routing_minus_lookback": [
+          0.16666666666666666,
+          0.27778175740210126
+        ]
+      }
+    },
+    "repair": [
+      {
+        "policy": "routing",
+        "budget": 60,
+        "calls": 60,
+        "fixed": 4,
+        "spoiled": 0,
+        "net_fixed": 4,
+        "generated_tokens": 4418
+      },
+      {
+        "policy": "baseline",
+        "budget": 60,
+        "calls": 60,
+        "fixed": 6,
+        "spoiled": 0,
+        "net_fixed": 6,
+        "generated_tokens": 4308
+      },
+      {
+        "policy": "lookback",
+        "budget": 60,
+        "calls": 60,
+        "fixed": 6,
+        "spoiled": 1,
+        "net_fixed": 5,
+        "generated_tokens": 4363
+      },
+      {
+        "policy": "confidence",
+        "budget": 60,
+        "calls": 60,
+        "fixed": 8,
+        "spoiled": 1,
+        "net_fixed": 7,
+        "generated_tokens": 2701
+      },
+      {
+        "policy": "random",
+        "budget": 60,
+        "calls": 60,
+        "fixed": 3,
+        "spoiled": 5,
+        "net_fixed": -2,
+        "generated_tokens": 1742
+      },
+      {
+        "policy": "routing",
+        "budget": 120,
+        "calls": 120,
+        "fixed": 18,
+        "spoiled": 1,
+        "net_fixed": 17,
+        "generated_tokens": 7795
+      },
+      {
+        "policy": "baseline",
+        "budget": 120,
+        "calls": 120,
+        "fixed": 15,
+        "spoiled": 1,
+        "net_fixed": 14,
+        "generated_tokens": 7898
+      },
+      {
+        "policy": "lookback",
+        "budget": 120,
+        "calls": 120,
+        "fixed": 19,
+        "spoiled": 1,
+        "net_fixed": 18,
+        "generated_tokens": 7765
+      },
+      {
+        "policy": "confidence",
+        "budget": 120,
+        "calls": 120,
+        "fixed": 16,
+        "spoiled": 2,
+        "net_fixed": 14,
+        "generated_tokens": 5124
+      },
+      {
+        "policy": "random",
+        "budget": 120,
+        "calls": 120,
+        "fixed": 4,
+        "spoiled": 6,
+        "net_fixed": -2,
+        "generated_tokens": 3576
+      },
+      {
+        "policy": "routing",
+        "budget": 180,
+        "calls": 180,
+        "fixed": 39,
+        "spoiled": 3,
+        "net_fixed": 36,
+        "generated_tokens": 10229
+      },
+      {
+        "policy": "baseline",
+        "budget": 180,
+        "calls": 180,
+        "fixed": 22,
+        "spoiled": 1,
+        "net_fixed": 21,
+        "generated_tokens": 9997
+      },
+      {
+        "policy": "lookback",
+        "budget": 180,
+        "calls": 180,
+        "fixed": 40,
+        "spoiled": 1,
+        "net_fixed": 39,
+        "generated_tokens": 10109
+      },
+      {
+        "policy": "confidence",
+        "budget": 180,
+        "calls": 180,
+        "fixed": 21,
+        "spoiled": 4,
+        "net_fixed": 17,
+        "generated_tokens": 7152
+      },
+      {
+        "policy": "random",
+        "budget": 180,
+        "calls": 180,
+        "fixed": 7,
+        "spoiled": 12,
+        "net_fixed": -5,
+        "generated_tokens": 5424
+      },
+      {
+        "policy": "routing",
+        "budget": 240,
+        "calls": 240,
+        "fixed": 56,
+        "spoiled": 3,
+        "net_fixed": 53,
+        "generated_tokens": 12455
+      },
+      {
+        "policy": "baseline",
+        "budget": 240,
+        "calls": 240,
+        "fixed": 38,
+        "spoiled": 1,
+        "net_fixed": 37,
+        "generated_tokens": 11987
+      },
+      {
+        "policy": "lookback",
+        "budget": 240,
+        "calls": 240,
+        "fixed": 56,
+        "spoiled": 2,
+        "net_fixed": 54,
+        "generated_tokens": 12266
+      },
+      {
+        "policy": "confidence",
+        "budget": 240,
+        "calls": 240,
+        "fixed": 31,
+        "spoiled": 9,
+        "net_fixed": 22,
+        "generated_tokens": 8511
+      },
+      {
+        "policy": "random",
+        "budget": 240,
+        "calls": 240,
+        "fixed": 9,
+        "spoiled": 15,
+        "net_fixed": -6,
+        "generated_tokens": 7226
+      }
+    ]
+  }
+}

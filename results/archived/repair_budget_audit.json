@@ -1,0 +1,697 @@
+{
+  "original_budgets": [
+    120,
+    240
+  ],
+  "call_budget_rows": [
+    {
+      "policy": "routing",
+      "budget": 60,
+      "calls": 60,
+      "fixed": 4,
+      "spoiled": 0,
+      "net_fixed": 4,
+      "generated_tokens": 4418,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "baseline",
+      "budget": 60,
+      "calls": 60,
+      "fixed": 6,
+      "spoiled": 0,
+      "net_fixed": 6,
+      "generated_tokens": 4308,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "lookback",
+      "budget": 60,
+      "calls": 60,
+      "fixed": 6,
+      "spoiled": 1,
+      "net_fixed": 5,
+      "generated_tokens": 4363,
+      "correct_selected": 1,
+      "spoil_rate_among_correct_selected": 1.0
+    },
+    {
+      "policy": "confidence",
+      "budget": 60,
+      "calls": 60,
+      "fixed": 8,
+      "spoiled": 1,
+      "net_fixed": 7,
+      "generated_tokens": 2701,
+      "correct_selected": 2,
+      "spoil_rate_among_correct_selected": 0.5
+    },
+    {
+      "policy": "random",
+      "budget": 60,
+      "calls": 60,
+      "fixed": 3,
+      "spoiled": 5,
+      "net_fixed": -2,
+      "generated_tokens": 1742,
+      "correct_selected": 44,
+      "spoil_rate_among_correct_selected": 0.11363636363636363
+    },
+    {
+      "policy": "routing",
+      "budget": 120,
+      "calls": 120,
+      "fixed": 18,
+      "spoiled": 1,
+      "net_fixed": 17,
+      "generated_tokens": 7795,
+      "correct_selected": 3,
+      "spoil_rate_among_correct_selected": 0.3333333333333333
+    },
+    {
+      "policy": "baseline",
+      "budget": 120,
+      "calls": 120,
+      "fixed": 15,
+      "spoiled": 1,
+      "net_fixed": 14,
+      "generated_tokens": 7898,
+      "correct_selected": 7,
+      "spoil_rate_among_correct_selected": 0.14285714285714285
+    },
+    {
+      "policy": "lookback",
+      "budget": 120,
+      "calls": 120,
+      "fixed": 19,
+      "spoiled": 1,
+      "net_fixed": 18,
+      "generated_tokens": 7765,
+      "correct_selected": 6,
+      "spoil_rate_among_correct_selected": 0.16666666666666666
+    },
+    {
+      "policy": "confidence",
+      "budget": 120,
+      "calls": 120,
+      "fixed": 16,
+      "spoiled": 2,
+      "net_fixed": 14,
+      "generated_tokens": 5124,
+      "correct_selected": 16,
+      "spoil_rate_among_correct_selected": 0.125
+    },
+    {
+      "policy": "random",
+      "budget": 120,
+      "calls": 120,
+      "fixed": 4,
+      "spoiled": 6,
+      "net_fixed": -2,
+      "generated_tokens": 3576,
+      "correct_selected": 85,
+      "spoil_rate_among_correct_selected": 0.07058823529411765
+    },
+    {
+      "policy": "routing",
+      "budget": 180,
+      "calls": 180,
+      "fixed": 39,
+      "spoiled": 3,
+      "net_fixed": 36,
+      "generated_tokens": 10229,
+      "correct_selected": 6,
+      "spoil_rate_among_correct_selected": 0.5
+    },
+    {
+      "policy": "baseline",
+      "budget": 180,
+      "calls": 180,
+      "fixed": 22,
+      "spoiled": 1,
+      "net_fixed": 21,
+      "generated_tokens": 9997,
+      "correct_selected": 12,
+      "spoil_rate_among_correct_selected": 0.08333333333333333
+    },
+    {
+      "policy": "lookback",
+      "budget": 180,
+      "calls": 180,
+      "fixed": 40,
+      "spoiled": 1,
+      "net_fixed": 39,
+      "generated_tokens": 10109,
+      "correct_selected": 6,
+      "spoil_rate_among_correct_selected": 0.16666666666666666
+    },
+    {
+      "policy": "confidence",
+      "budget": 180,
+      "calls": 180,
+      "fixed": 21,
+      "spoiled": 4,
+      "net_fixed": 17,
+      "generated_tokens": 7152,
+      "correct_selected": 39,
+      "spoil_rate_among_correct_selected": 0.10256410256410256
+    },
+    {
+      "policy": "random",
+      "budget": 180,
+      "calls": 180,
+      "fixed": 7,
+      "spoiled": 12,
+      "net_fixed": -5,
+      "generated_tokens": 5424,
+      "correct_selected": 128,
+      "spoil_rate_among_correct_selected": 0.09375
+    },
+    {
+      "policy": "routing",
+      "budget": 240,
+      "calls": 240,
+      "fixed": 56,
+      "spoiled": 3,
+      "net_fixed": 53,
+      "generated_tokens": 12455,
+      "correct_selected": 13,
+      "spoil_rate_among_correct_selected": 0.23076923076923078
+    },
+    {
+      "policy": "baseline",
+      "budget": 240,
+      "calls": 240,
+      "fixed": 38,
+      "spoiled": 1,
+      "net_fixed": 37,
+      "generated_tokens": 11987,
+      "correct_selected": 31,
+      "spoil_rate_among_correct_selected": 0.03225806451612903
+    },
+    {
+      "policy": "lookback",
+      "budget": 240,
+      "calls": 240,
+      "fixed": 56,
+      "spoiled": 2,
+      "net_fixed": 54,
+      "generated_tokens": 12266,
+      "correct_selected": 7,
+      "spoil_rate_among_correct_selected": 0.2857142857142857
+    },
+    {
+      "policy": "confidence",
+      "budget": 240,
+      "calls": 240,
+      "fixed": 31,
+      "spoiled": 9,
+      "net_fixed": 22,
+      "generated_tokens": 8511,
+      "correct_selected": 65,
+      "spoil_rate_among_correct_selected": 0.13846153846153847
+    },
+    {
+      "policy": "random",
+      "budget": 240,
+      "calls": 240,
+      "fixed": 9,
+      "spoiled": 15,
+      "net_fixed": -6,
+      "generated_tokens": 7226,
+      "correct_selected": 177,
+      "spoil_rate_among_correct_selected": 0.0847457627118644
+    }
+  ],
+  "token_budget_rows": [
+    {
+      "policy": "routing",
+      "token_budget": 2000,
+      "calls": 27,
+      "fixed": 4,
+      "spoiled": 0,
+      "net_fixed": 4,
+      "generated_tokens": 1948,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "baseline",
+      "token_budget": 2000,
+      "calls": 27,
+      "fixed": 5,
+      "spoiled": 0,
+      "net_fixed": 5,
+      "generated_tokens": 1948,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "lookback",
+      "token_budget": 2000,
+      "calls": 28,
+      "fixed": 3,
+      "spoiled": 0,
+      "net_fixed": 3,
+      "generated_tokens": 1991,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "confidence",
+      "token_budget": 2000,
+      "calls": 47,
+      "fixed": 7,
+      "spoiled": 1,
+      "net_fixed": 6,
+      "generated_tokens": 1989,
+      "correct_selected": 2,
+      "spoil_rate_among_correct_selected": 0.5
+    },
+    {
+      "policy": "random",
+      "token_budget": 2000,
+      "calls": 68,
+      "fixed": 3,
+      "spoiled": 5,
+      "net_fixed": -2,
+      "generated_tokens": 1993,
+      "correct_selected": 50,
+      "spoil_rate_among_correct_selected": 0.1
+    },
+    {
+      "policy": "routing",
+      "token_budget": 4000,
+      "calls": 54,
+      "fixed": 4,
+      "spoiled": 0,
+      "net_fixed": 4,
+      "generated_tokens": 3978,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "baseline",
+      "token_budget": 4000,
+      "calls": 55,
+      "fixed": 6,
+      "spoiled": 0,
+      "net_fixed": 6,
+      "generated_tokens": 3937,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "lookback",
+      "token_budget": 4000,
+      "calls": 55,
+      "fixed": 5,
+      "spoiled": 1,
+      "net_fixed": 4,
+      "generated_tokens": 3997,
+      "correct_selected": 1,
+      "spoil_rate_among_correct_selected": 1.0
+    },
+    {
+      "policy": "confidence",
+      "token_budget": 4000,
+      "calls": 91,
+      "fixed": 14,
+      "spoiled": 1,
+      "net_fixed": 13,
+      "generated_tokens": 3974,
+      "correct_selected": 6,
+      "spoil_rate_among_correct_selected": 0.16666666666666666
+    },
+    {
+      "policy": "random",
+      "token_budget": 4000,
+      "calls": 132,
+      "fixed": 4,
+      "spoiled": 7,
+      "net_fixed": -3,
+      "generated_tokens": 3966,
+      "correct_selected": 95,
+      "spoil_rate_among_correct_selected": 0.07368421052631578
+    },
+    {
+      "policy": "routing",
+      "token_budget": 6000,
+      "calls": 82,
+      "fixed": 6,
+      "spoiled": 1,
+      "net_fixed": 5,
+      "generated_tokens": 5954,
+      "correct_selected": 1,
+      "spoil_rate_among_correct_selected": 1.0
+    },
+    {
+      "policy": "baseline",
+      "token_budget": 6000,
+      "calls": 83,
+      "fixed": 8,
+      "spoiled": 0,
+      "net_fixed": 8,
+      "generated_tokens": 5940,
+      "correct_selected": 0,
+      "spoil_rate_among_correct_selected": null
+    },
+    {
+      "policy": "lookback",
+      "token_budget": 6000,
+      "calls": 84,
+      "fixed": 9,
+      "spoiled": 1,
+      "net_fixed": 8,
+      "generated_tokens": 5975,
+      "correct_selected": 1,
+      "spoil_rate_among_correct_selected": 1.0
+    },
+    {
+      "policy": "confidence",
+      "token_budget": 6000,
+      "calls": 144,
+      "fixed": 17,
+      "spoiled": 3,
+      "net_fixed": 14,
+      "generated_tokens": 5976,
+      "correct_selected": 25,
+      "spoil_rate_among_correct_selected": 0.12
+    },
+    {
+      "policy": "random",
+      "token_budget": 6000,
+      "calls": 201,
+      "fixed": 7,
+      "spoiled": 12,
+      "net_fixed": -5,
+      "generated_tokens": 5949,
+      "correct_selected": 146,
+      "spoil_rate_among_correct_selected": 0.0821917808219178
+    },
+    {
+      "policy": "routing",
+      "token_budget": 7000,
+      "calls": 99,
+      "fixed": 12,
+      "spoiled": 1,
+      "net_fixed": 11,
+      "generated_tokens": 6968,
+      "correct_selected": 3,
+      "spoil_rate_among_correct_selected": 0.3333333333333333
+    },
+    {
+      "policy": "baseline",
+      "token_budget": 7000,
+      "calls": 101,
+      "fixed": 14,
+      "spoiled": 1,
+      "net_fixed": 13,
+      "generated_tokens": 6965,
+      "correct_selected": 2,
+      "spoil_rate_among_correct_selected": 0.5
+    },
+    {
+      "policy": "lookback",
+      "token_budget": 7000,
+      "calls": 100,
+      "fixed": 13,
+      "spoiled": 1,
+      "net_fixed": 12,
+      "generated_tokens": 6935,
+      "correct_selected": 3,
+      "spoil_rate_among_correct_selected": 0.3333333333333333
+    },
+    {
+      "policy": "confidence",
+      "token_budget": 7000,
+      "calls": 173,
+      "fixed": 21,
+      "spoiled": 4,
+      "net_fixed": 17,
+      "generated_tokens": 6989,
+      "correct_selected": 36,
+      "spoil_rate_among_correct_selected": 0.1111111111111111
+    },
+    {
+      "policy": "random",
+      "token_budget": 7000,
+      "calls": 234,
+      "fixed": 9,
+      "spoiled": 14,
+      "net_fixed": -5,
+      "generated_tokens": 6995,
+      "correct_selected": 174,
+      "spoil_rate_among_correct_selected": 0.08045977011494253
+    }
+  ],
+  "contrasts": {
+    "routing_minus_baseline_at_120": {
+      "net_fix_diff": 3,
+      "ci95": [
+        -5.0,
+        11.0
+      ]
+    },
+    "routing_minus_lookback_at_120": {
+      "net_fix_diff": -1,
+      "ci95": [
+        -10.0,
+        9.0
+      ]
+    },
+    "routing_minus_confidence_at_120": {
+      "net_fix_diff": 3,
+      "ci95": [
+        -10.0,
+        17.0
+      ]
+    },
+    "routing_minus_random_at_120": {
+      "net_fix_diff": 19,
+      "ci95": [
+        8.0,
+        31.0
+      ]
+    },
+    "routing_minus_baseline_at_240": {
+      "net_fix_diff": 16,
+      "ci95": [
+        3.0,
+        30.0
+      ]
+    },
+    "routing_minus_lookback_at_240": {
+      "net_fix_diff": -1,
+      "ci95": [
+        -10.0,
+        7.0
+      ]
+    },
+    "routing_minus_confidence_at_240": {
+      "net_fix_diff": 31,
+      "ci95": [
+        10.0,
+        52.0
+      ]
+    },
+    "routing_minus_random_at_240": {
+      "net_fix_diff": 59,
+      "ci95": [
+        40.0,
+        79.0
+      ]
+    }
+  },
+  "policy_order_matches_saved_features": {
+    "routing": true,
+    "baseline": true,
+    "lookback": true,
+    "confidence": true
+  },
+  "requested": 790,
+  "captured": 790,
+  "missing_requests": 0,
+  "plan_hash_matches_frozen": true,
+  "limitations": [
+    "New 60/180-call and all token-budget curves are retrospective, not new confirmation.",
+    "Token totals are generated output only, not prompt/prefill tokens, latency, money or full compute.",
+    "Stop at first unaffordable repair in frozen order; no outcome-based selection or missing repair generation.",
+    "Only 240 candidates per policy were frozen/captured; cannot extrapolate beyond available candidates.",
+    "Budget points chosen during this retrospective audit; all comparisons exploratory and intervals pointwise, without multiplicity correction.",
+    "Realized completion lengths are used for offline cost-normalized prefixes, not an implementable advance guarantee of token spending.",
+    "Bootstrap intervals condition on selected prefixes and observed costs; they do not include uncertainty from refitting policies or regenerating repairs."
+  ],
+  "retrospective_contrasts": {
+    "calls_60_routing_minus_baseline": {
+      "diff": -2.0,
+      "ci95": [
+        -8.0,
+        4.024999999999864
+      ]
+    },
+    "calls_60_routing_minus_lookback": {
+      "diff": -1.0,
+      "ci95": [
+        -5.0,
+        2.0
+      ]
+    },
+    "calls_60_routing_minus_confidence": {
+      "diff": -3.0,
+      "ci95": [
+        -10.0,
+        4.0
+      ]
+    },
+    "calls_60_routing_minus_random": {
+      "diff": 6.0,
+      "ci95": [
+        -1.0,
+        13.0
+      ]
+    },
+    "calls_180_routing_minus_baseline": {
+      "diff": 15.0,
+      "ci95": [
+        2.9750000000000014,
+        28.0
+      ]
+    },
+    "calls_180_routing_minus_lookback": {
+      "diff": -3.0,
+      "ci95": [
+        -15.0,
+        10.0
+      ]
+    },
+    "calls_180_routing_minus_confidence": {
+      "diff": 19.0,
+      "ci95": [
+        2.0,
+        37.0
+      ]
+    },
+    "calls_180_routing_minus_random": {
+      "diff": 41.0,
+      "ci95": [
+        23.0,
+        60.0
+      ]
+    },
+    "tokens_2000_routing_minus_baseline": {
+      "diff": -1.0,
+      "ci95": [
+        -7.0,
+        5.0
+      ]
+    },
+    "tokens_2000_routing_minus_lookback": {
+      "diff": 1.0,
+      "ci95": [
+        -3.0,
+        6.0
+      ]
+    },
+    "tokens_2000_routing_minus_confidence": {
+      "diff": -2.0,
+      "ci95": [
+        -9.0,
+        5.0
+      ]
+    },
+    "tokens_2000_routing_minus_random": {
+      "diff": 6.0,
+      "ci95": [
+        -1.0,
+        13.0
+      ]
+    },
+    "tokens_4000_routing_minus_baseline": {
+      "diff": -2.0,
+      "ci95": [
+        -8.0,
+        4.024999999999864
+      ]
+    },
+    "tokens_4000_routing_minus_lookback": {
+      "diff": 0.0,
+      "ci95": [
+        -4.0,
+        4.0
+      ]
+    },
+    "tokens_4000_routing_minus_confidence": {
+      "diff": -9.0,
+      "ci95": [
+        -18.0,
+        -0.9750000000001364
+      ]
+    },
+    "tokens_4000_routing_minus_random": {
+      "diff": 7.0,
+      "ci95": [
+        0.0,
+        15.0
+      ]
+    },
+    "tokens_6000_routing_minus_baseline": {
+      "diff": -3.0,
+      "ci95": [
+        -8.0,
+        0.0
+      ]
+    },
+    "tokens_6000_routing_minus_lookback": {
+      "diff": -3.0,
+      "ci95": [
+        -8.0,
+        0.0
+      ]
+    },
+    "tokens_6000_routing_minus_confidence": {
+      "diff": -9.0,
+      "ci95": [
+        -19.0,
+        0.0
+      ]
+    },
+    "tokens_6000_routing_minus_random": {
+      "diff": 10.0,
+      "ci95": [
+        1.0,
+        20.0
+      ]
+    },
+    "tokens_7000_routing_minus_baseline": {
+      "diff": -2.0,
+      "ci95": [
+        -6.0,
+        0.0
+      ]
+    },
+    "tokens_7000_routing_minus_lookback": {
+      "diff": -1.0,
+      "ci95": [
+        -3.0,
+        0.0
+      ]
+    },
+    "tokens_7000_routing_minus_confidence": {
+      "diff": -6.0,
+      "ci95": [
+        -18.0,
+        5.0
+      ]
+    },
+    "tokens_7000_routing_minus_random": {
+      "diff": 16.0,
+      "ci95": [
+        4.0,
+        28.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model_name": "Qwen/Qwen3-8B",
+  "revision": null,
+  "model_type": "qwen3",
+  "attention_layers": null,
+  "hidden_layers": null,
+  "head_indices": null,
+  "enable_thinking": false,
+  "thresholds": null,
+  "scientific_status": "Experimental dense-Qwen3 adapter template; no qualified detector weights or model performance."
+}

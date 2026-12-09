@@ -1,0 +1,231 @@
+{
+  "all45_checkpoint_hashes_match_original_study_freeze": true,
+  "original_freeze_manifest_sha256": "77fceb974a8f3da66078f2c97b5bc16a43c107a2a53f1e6f40dae0e8b469a1a2",
+  "checks": [
+    {
+      "checkpoint": "artifacts/routing_s7_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s7_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s7_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s7_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s7_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s7_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s7_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s7_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s7_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s7_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s42_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s42_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s42_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s42_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s42_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s42_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s42_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s42_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s42_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s42_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s137_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s137_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s137_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s137_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s137_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s137_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s137_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s137_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/routing_s137_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/probe_s137_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s7_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s7_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s7_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s7_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s7_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s42_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s42_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s42_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s42_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s42_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s137_f0.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s137_f1.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s137_f2.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s137_f3.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    },
+    {
+      "checkpoint": "artifacts/lookback_s137_f4.npz",
+      "in_original_six_step_freeze": true,
+      "original_hash_matches": true
+    }
+  ]
+}

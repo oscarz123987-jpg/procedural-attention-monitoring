@@ -1,0 +1,30 @@
+{
+  "six_predictions.json": {
+    "sha256": "b1442de0496180c74fe0f9ae59c7bfe242588fc27034eebfeea4fa4197fd7c03",
+    "bytes": 1271581
+  },
+  "eight_predictions.json": {
+    "sha256": "9c55cdb4122b2579dad7b57a1e5fa8be074d1062da0af48cd94d03ceb6a8ab56",
+    "bytes": 1401254
+  },
+  "temporal_predictions.json": {
+    "sha256": "7deb16efba76b90aeb1911b1a16b938ad789f3e18e433c114a7c7e4d9d349e20",
+    "bytes": 1283035
+  },
+  "temporal_repair_plan.json": {
+    "sha256": "08bdbaae3f158c639baf87760a0c964f55379346587270eafbf3f888b016c5a8",
+    "bytes": 148589
+  },
+  "temporal_repairs.json": {
+    "sha256": "c4be79436e89d420f1ad591fa78d5c952a87e030841424f01875c31ca117abdb",
+    "bytes": 249224
+  },
+  "prediction_reproduction.json": {
+    "sha256": "274cdbe0cd06620fb0a1b1e3f8142b7a26630258644204b4fe688be3ff5f5dd7",
+    "bytes": 17949
+  },
+  "repair_budget_audit.json": {
+    "sha256": "8a2ce54b1069412df30252cfac79b94e19d3eb5ae6760de59ddb9c8f5ec6f2cc",
+    "bytes": 15726
+  }
+}

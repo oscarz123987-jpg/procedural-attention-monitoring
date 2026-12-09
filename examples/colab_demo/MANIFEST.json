@@ -1,0 +1,7 @@
+{
+  "correct.npz": "a47f4b2ede9e7b475b867079507e6d56b071cd177c7acb1328f8f04eeb260453",
+  "correct.json": "ccdc18f3525987b2003b376b7a37edc59a6df20b702d1b2c2fb377670e081eda",
+  "known_error.npz": "49071fef54d6b5ba3c8f2ec2fb77a597540b922ce87375b1bd2ff38b7173b779",
+  "reference_rule.json": "3dd4fcee1850f1ec10e96f62db0b3f2d86ab840418674ce5241550bef620cdbc",
+  "known_error.json": "00defa8d5a1b16cc9477229e20dc224eedf3159afebdcb22577376abe7982f34"
+}

@@ -1,0 +1,130 @@
+{
+  "collection_a_confirmation.py": {
+    "source": "detector_integration/multistep/collection_a_confirmation.py",
+    "sha256": "71aeeba3afa362512733557d753b88732ce911d8a97859b8a502b79ad43733b9"
+  },
+  "dev_pilot_v3.py": {
+    "source": "detector_integration/multistep/dev_pilot_v3.py",
+    "sha256": "3f59c279fd1b49754636dd6c761307bd93cf984763cea1f13dbc1d0f5659120a"
+  },
+  "rthd_propagation.py": {
+    "source": "detector_integration/multistep/rthd_propagation.py",
+    "sha256": "5018dcf2671d87a81c0bbacfd9e6595571d40c35a8003c2d0cbc0f5144bcccb3"
+  },
+  "LENGTH_TRANSFER_PROTOCOL.md": {
+    "source": "detector_integration/multistep/LENGTH_TRANSFER_PROTOCOL.md",
+    "sha256": "f74fca624399191d56214fe40885ddba6f44d5b60b98e21d84609faf3ea312b9"
+  },
+  "midline_routing_dev.py": {
+    "source": "detector_integration/multistep/midline_routing_dev.py",
+    "sha256": "6aac866a40473c472c9a03403f4e1d086ab59c528edb9b33d9d296f05f17fcd1"
+  },
+  "paired_propagation_pilot.py": {
+    "source": "detector_integration/multistep/paired_propagation_pilot.py",
+    "sha256": "9730f4399523cb0d6c443c09a2bedbbaff4ac3459e25167eb0e136aedf4d1335"
+  },
+  "operation_guard_audit.py": {
+    "source": "detector_integration/multistep/weakness_resolution_v1/operation_guard_audit.py",
+    "sha256": "14732b57b3a762f2e10f3dc3dde2f83a94344fb14b04bfad2adb7afde0eb1c36"
+  },
+  "final_revision_preflight.py": {
+    "source": "detector_integration/multistep/final_revision_preflight.py",
+    "sha256": "a4508863b60a283c7713f3c590887fc562f29c010ac33f7b840ef0d057c6fb72"
+  },
+  "temporal_experiment_data.py": {
+    "source": "detector_integration/multistep/temporal_experiment_data.py",
+    "sha256": "e7bbad402524ef8d29f3f53cae66beaf27cfb50e9d9191e4581267df36fd8396"
+  },
+  "routing_improvement_dev.py": {
+    "source": "detector_integration/multistep/routing_improvement_dev.py",
+    "sha256": "24d7bcaea5b219c5efce5da0d1b3bde91920dae22b7404fe30987e67c84ce035"
+  },
+  "dev_pilot_v2.py": {
+    "source": "detector_integration/multistep/dev_pilot_v2.py",
+    "sha256": "c5195a8d346a4ea0667463225e993d570ba4ba9f0790fb7e44518a1492cb080e"
+  },
+  "bench_collect.py": {
+    "source": "detector_integration/multistep/bench_collect.py",
+    "sha256": "5ffb306d4c406d3e968061e60d1426759b48587421ec2161e7e362cb0279afcd"
+  },
+  "temporal_experiment.py": {
+    "source": "detector_integration/multistep/temporal_experiment.py",
+    "sha256": "6c72770056d46c39535210eaa68a193e6742b20fc0e90f78f98388698c4e4572"
+  },
+  "length_transfer_study.py": {
+    "source": "detector_integration/multistep/length_transfer_study.py",
+    "sha256": "ed02e304f7c60b31df0fe0ae6b5c25496e5d98e699f5307113b1792f4bec3663"
+  },
+  "attention_provenance_fit.py": {
+    "source": "detector_integration/multistep/attention_provenance_fit.py",
+    "sha256": "bf483bfda82c74b35939f3ce627380c6caa3805adaa4d4b3c61c287eb140f66d"
+  },
+  "attention_confirmation.py": {
+    "source": "detector_integration/multistep/attention_confirmation.py",
+    "sha256": "2dc3fe3f57423db6dc3c72b6890c670b270edcf9f53fca372195fdeda0815a33"
+  },
+  "CHAIN8_STUDY_PROTOCOL.md": {
+    "source": "detector_integration/multistep/CHAIN8_STUDY_PROTOCOL.md",
+    "sha256": "d5c94db5ee7de2a4b4f77652605f02175039e555013139ef91da22c669e5a40f"
+  },
+  "final_development_run.py": {
+    "source": "detector_integration/multistep/final_development_run.py",
+    "sha256": "1e298e6aa0835cc346e49b276dc1631026ec3281178498e2b927932ad42740a8"
+  },
+  "dev_pilot.py": {
+    "source": "detector_integration/multistep/dev_pilot.py",
+    "sha256": "b39c0e101083e5e05ca20ce04bce51f14787f324abc3e3086969f78653ef6f4a"
+  },
+  "TEMPORAL_D_STUDY_PROTOCOL.md": {
+    "source": "detector_integration/multistep/TEMPORAL_D_STUDY_PROTOCOL.md",
+    "sha256": "2c9874307671a6d60eb77c2728cc004b86f27756d03512f4daec35a5c5a00d77"
+  },
+  "bench_data.py": {
+    "source": "detector_integration/multistep/bench_data.py",
+    "sha256": "3b043872b18e79fc1ee3d7f640489e708cfae87f10cf58671c320e5e23b6980a"
+  },
+  "attention_confirmation_capture.py": {
+    "source": "detector_integration/multistep/attention_confirmation_capture.py",
+    "sha256": "3dc904335c235c426f3b630c038ff5a33dfc7c730ea38d7ca062da6d3df66bf0"
+  },
+  "attention_provenance_robustness.py": {
+    "source": "detector_integration/multistep/attention_provenance_robustness.py",
+    "sha256": "d84530b80095e0dbfec92aac14c8787bfd4797ed1b6890119e7771f40ed91f62"
+  },
+  "multistep_bench.py": {
+    "source": "detector_integration/multistep/multistep_bench.py",
+    "sha256": "2bb3620b3bcf0b081d58b70d5e0ec23a6f33a9439c0ab3ebc088fd2261bdd77e"
+  },
+  "temporal_c_study.py": {
+    "source": "detector_integration/multistep/temporal_c_study.py",
+    "sha256": "7b5030ca24f71311a39937c0544cac613f4dd099fc3f434a5a30f7c505593188"
+  },
+  "followup_studies.py": {
+    "source": "detector_integration/multistep/followup_studies.py",
+    "sha256": "ce9d4628a9a4f6b833b9dc1dba86f01402e377447ce2d7de4d825c8ae510691c"
+  },
+  "temporal_d_study.py": {
+    "source": "detector_integration/multistep/temporal_d_study.py",
+    "sha256": "f9fb028702284c917c8f00ae1e31319f62b6603a6847492e064257b62a8cc81c"
+  },
+  "checker_reference.py": {
+    "source": "detector_integration/multistep/weakness_resolution_v1/checker_reference.py",
+    "sha256": "d9e38324ec3d3a75ffa3696b70548428b9252077b21789bebbf7cdf6d192c5c9"
+  },
+  "gate1.py": {
+    "source": "detector_integration/multistep/gate1.py",
+    "sha256": "dd9b5c4efd086a1d70def218afa8895ea5a2fb7713ca7d4535ea45c7539ab055"
+  },
+  "instruction_innovation_pilot.py": {
+    "source": "detector_integration/multistep/instruction_innovation_pilot.py",
+    "sha256": "7ad4de56fd0bb92743d1af49e786c834827c86b519c6bb3cc496d32d9d006974"
+  },
+  "chain8_study.py": {
+    "source": "detector_integration/multistep/chain8_study.py",
+    "sha256": "6f3058d0ad6d9e73d36186e1e26cac56d0cc6ad6cb78ac51cb40f4b5e9a0f7f7"
+  },
+  "final_revision_calibration.py": {
+    "source": "detector_integration/multistep/final_revision_calibration.py",
+    "sha256": "5c2cec31d11752c04d342e6e52ff7e6eca5e1d985989f8cd8739ea661507b02e"
+  }
+}

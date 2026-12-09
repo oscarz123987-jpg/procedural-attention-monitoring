@@ -1,0 +1,17 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "scope": "Original six-step equation_cmp_example setting",
+  "source_sha256": "3f36b1e9f5d1c14d8303de042f101e9571f25effd979fd931ba747b872a9c640",
+  "rule": {
+    "threshold": 0.9834682067235311,
+    "no_alert": false,
+    "n_negative_groups": 86,
+    "k_allowed": 4,
+    "false_alarm_groups": 4,
+    "observed_fpr": 0.046511627906976744,
+    "cp_upper95": 0.10327809264274568,
+    "rule": "matched_point_5pct"
+  },
+  "edited_examples": "Exploratory use of reference threshold; no claimed calibrated FPR"
+}

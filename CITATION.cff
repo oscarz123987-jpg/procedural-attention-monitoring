@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the research report; this package is a private research release candidate."
+title: "Procedural Attention Monitoring"
+authors:
+  - family-names: Zhu
+    given-names: Oscar
+year: 2026
+type: software
+version: 0.1.0

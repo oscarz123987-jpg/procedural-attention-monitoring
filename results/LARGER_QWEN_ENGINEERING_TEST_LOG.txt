@@ -1,0 +1,14 @@
+test_cheap_features_do_not_use_final_length (test_study.StudyTests.test_cheap_features_do_not_use_final_length) ... ok
+test_native_label_polarity (test_study.StudyTests.test_native_label_polarity) ... ok
+test_native_window_causality (test_study.StudyTests.test_native_window_causality) ... ok
+test_negative_only_group_calibration (test_study.StudyTests.test_negative_only_group_calibration) ... ok
+test_no_partial_result_false_alarm (test_study.StudyTests.test_no_partial_result_false_alarm) ... ok
+test_pair_bootstrap_zero (test_study.StudyTests.test_pair_bootstrap_zero) ... ok
+test_pairing_and_source_signatures (test_study.StudyTests.test_pairing_and_source_signatures) ... ok
+test_prefix_source_control_causality (test_study.StudyTests.test_prefix_source_control_causality) ... ok
+test_training_memory_and_split_contract (test_study.StudyTests.test_training_memory_and_split_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.058s
+
+OK

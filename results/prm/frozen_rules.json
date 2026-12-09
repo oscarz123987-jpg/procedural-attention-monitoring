@@ -1,0 +1,101 @@
+{
+  "run": {
+    "model": "Qwen/Qwen2.5-Math-PRM-7B",
+    "revision": "0610740060112df12585d00a1c5f4624d2f59051",
+    "policy": "official-chat-direct-prefix-fp32-softmax-bf16-eager-v2",
+    "marker_id": 151651,
+    "torch": "2.14.1+cu130",
+    "transformers": "4.48.3",
+    "cuda": "13.0",
+    "gpu": "NVIDIA L4"
+  },
+  "audit_sha256": "0989449b96fe8021b1ad1affab9261286771bc2f699294db30079ca914d7d4bd",
+  "calibration_scores_sha256": "f1d5bbcc7358ca4601c732aaba534545ef2642bd1a1a2890466432cfddc0f217",
+  "rules": {
+    "1": {
+      "budget": 0,
+      "correct_groups": 86,
+      "nominal_group_fpr": 0.01,
+      "prm": 0.9656413123011589,
+      "routing": 0.996910826365153,
+      "fusion_routing": 0.996910826365153,
+      "fusion_prm": 0.9656413123011589,
+      "full": 0.9656413123011589,
+      "calibration_false_alarms": {
+        "prm": 0,
+        "routing": 0,
+        "fusion": 0,
+        "full": 0,
+        "checker": 1
+      }
+    },
+    "2": {
+      "budget": 1,
+      "correct_groups": 86,
+      "nominal_group_fpr": 0.02,
+      "prm": 0.8710366934537888,
+      "routing": 0.9967428723971049,
+      "fusion_routing": 0.996910826365153,
+      "fusion_prm": 0.8710366934537888,
+      "full": 0.8710366934537888,
+      "calibration_false_alarms": {
+        "prm": 1,
+        "routing": 1,
+        "fusion": 1,
+        "full": 1,
+        "checker": 1
+      }
+    },
+    "5": {
+      "budget": 4,
+      "correct_groups": 86,
+      "nominal_group_fpr": 0.05,
+      "prm": 0.09467768669128418,
+      "routing": 0.98346821864446,
+      "fusion_routing": 0.9928521712621053,
+      "fusion_prm": 0.14318770170211792,
+      "full": 0.09467768669128418,
+      "calibration_false_alarms": {
+        "prm": 4,
+        "routing": 4,
+        "fusion": 4,
+        "full": 4,
+        "checker": 1
+      }
+    },
+    "10": {
+      "budget": 8,
+      "correct_groups": 86,
+      "nominal_group_fpr": 0.1,
+      "prm": 0.007121384143829346,
+      "routing": 0.9738919019699097,
+      "fusion_routing": 0.98346821864446,
+      "fusion_prm": 0.020645976066589355,
+      "full": 0.020645976066589355,
+      "calibration_false_alarms": {
+        "prm": 8,
+        "routing": 8,
+        "fusion": 8,
+        "full": 8,
+        "checker": 1
+      }
+    },
+    "checker_budget": {
+      "budget": 1,
+      "correct_groups": 86,
+      "nominal_group_fpr": 0.011627906976744186,
+      "prm": 0.8710366934537888,
+      "routing": 0.9967428723971049,
+      "fusion_routing": 0.996910826365153,
+      "fusion_prm": 0.8710366934537888,
+      "full": 0.8710366934537888,
+      "calibration_false_alarms": {
+        "prm": 1,
+        "routing": 1,
+        "fusion": 1,
+        "full": 1,
+        "checker": 1
+      }
+    }
+  }
+}

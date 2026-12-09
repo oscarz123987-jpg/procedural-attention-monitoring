@@ -1,0 +1,10 @@
+{
+  "model_name": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": null,
+  "model_type": "qwen2",
+  "attention_layers": null,
+  "hidden_layers": null,
+  "head_indices": null,
+  "thresholds": null,
+  "scientific_status": "Template only. Run prepare_model_config.py to pin revision and derive architecture-specific dimensions. Train new detector weights; do not reuse original heads."
+}

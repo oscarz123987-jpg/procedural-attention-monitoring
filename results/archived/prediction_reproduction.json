@@ -1,0 +1,800 @@
+{
+  "checks": [
+    {
+      "study": "six",
+      "method": "baseline",
+      "field": "detection",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "baseline",
+      "field": "pooled_problem_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "baseline",
+      "field": "trajectory_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "baseline",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "baseline",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing",
+      "field": "detection",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing",
+      "field": "pooled_problem_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing",
+      "field": "trajectory_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "lookback",
+      "field": "detection",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "lookback",
+      "field": "pooled_problem_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "lookback",
+      "field": "trajectory_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "lookback",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "lookback",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "guard",
+      "field": "detection",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "guard",
+      "field": "pooled_problem_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "guard",
+      "field": "trajectory_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "guard",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing+guard",
+      "field": "detection",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing+guard",
+      "field": "pooled_problem_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing+guard",
+      "field": "trajectory_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "routing+guard",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "recompute",
+      "field": "detection",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "recompute",
+      "field": "pooled_problem_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "recompute",
+      "field": "trajectory_fpr",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "method": "recompute",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "field": "T1_routing_minus_baseline",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "field": "G1_routing_plus_guard_minus_guard",
+      "passed": true
+    },
+    {
+      "study": "six",
+      "field": "routing_minus_lookback",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "baseline",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "routing",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "lookback",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "baseline",
+      "field": "p1_detection",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "baseline",
+      "field": "p1_fpr",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "routing",
+      "field": "p1_detection",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "routing",
+      "field": "p1_fpr",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "lookback",
+      "field": "p1_detection",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "lookback",
+      "field": "p1_fpr",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "baseline",
+      "field": "p5_detection",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "baseline",
+      "field": "p5_fpr",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "routing",
+      "field": "p5_detection",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "routing",
+      "field": "p5_fpr",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "lookback",
+      "field": "p5_detection",
+      "passed": true
+    },
+    {
+      "study": "eight",
+      "method": "lookback",
+      "field": "p5_fpr",
+      "passed": true
+    },
+    {
+      "study": "temporalD",
+      "method": "baseline",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "temporalD",
+      "method": "routing",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "temporalD",
+      "method": "lookback",
+      "field": "auroc",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "120_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "120_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "120_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "120_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "120_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "120_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "120_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "120_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "120_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "120_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "120_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "120_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "120_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "120_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "120_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "120_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "120_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "120_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "120_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "120_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "240_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "240_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "240_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "routing",
+      "field": "240_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "240_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "240_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "240_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "baseline",
+      "field": "240_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "240_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "240_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "240_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "lookback",
+      "field": "240_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "240_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "240_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "240_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "confidence",
+      "field": "240_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "240_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "240_spoiled",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "240_net_fixed",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "method": "random",
+      "field": "240_generated_tokens",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_baseline_at_120",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_lookback_at_120",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_confidence_at_120",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_random_at_120",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_baseline_at_240",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_lookback_at_240",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_confidence_at_240",
+      "passed": true
+    },
+    {
+      "study": "repair",
+      "field": "routing_minus_random_at_240",
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true,
+  "results": {
+    "six": {
+      "methods": {
+        "baseline": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 279,
+          "caught": 93,
+          "detection": 0.3333333333333333,
+          "negative_groups": 170,
+          "false_alarm_groups": 9,
+          "pooled_problem_fpr": 0.052941176470588235,
+          "trajectory_fpr": 0.04361370716510903,
+          "auroc": 0.7899708572002814
+        },
+        "routing": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 279,
+          "caught": 147,
+          "detection": 0.5268817204301075,
+          "negative_groups": 170,
+          "false_alarm_groups": 1,
+          "pooled_problem_fpr": 0.0058823529411764705,
+          "trajectory_fpr": 0.003115264797507788,
+          "auroc": 0.8949184336582588
+        },
+        "lookback": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 279,
+          "caught": 161,
+          "detection": 0.5770609318996416,
+          "negative_groups": 170,
+          "false_alarm_groups": 10,
+          "pooled_problem_fpr": 0.058823529411764705,
+          "trajectory_fpr": 0.04672897196261682,
+          "auroc": 0.8271195524737882
+        },
+        "guard": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 279,
+          "caught": 222,
+          "detection": 0.7956989247311828,
+          "negative_groups": 170,
+          "false_alarm_groups": 1,
+          "pooled_problem_fpr": 0.0058823529411764705,
+          "trajectory_fpr": 0.003115264797507788,
+          "auroc": 0.8962918299668375
+        },
+        "routing+guard": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 279,
+          "caught": 270,
+          "detection": 0.967741935483871,
+          "negative_groups": 170,
+          "false_alarm_groups": 2,
+          "pooled_problem_fpr": 0.011764705882352941,
+          "trajectory_fpr": 0.006230529595015576,
+          "auroc": 0.8949184336582588
+        },
+        "recompute": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 279,
+          "caught": 278,
+          "detection": 0.996415770609319,
+          "negative_groups": 170,
+          "false_alarm_groups": 1,
+          "pooled_problem_fpr": 0.0058823529411764705,
+          "trajectory_fpr": 0.003115264797507788,
+          "auroc": 0.8949184336582588
+        }
+      },
+      "contrasts": {
+        "T1_routing_minus_baseline": {
+          "diff": 0.1935483870967742,
+          "ci95": [
+            0.12764990328820114,
+            0.26071816770186335
+          ]
+        },
+        "G1_routing_plus_guard_minus_guard": {
+          "diff": 0.17204301075268819,
+          "ci95": [
+            0.11635309617918313,
+            0.23444331469242496
+          ]
+        },
+        "routing_minus_lookback": {
+          "diff": -0.05017921146953405,
+          "ci95": [
+            -0.11348527296130839,
+            0.010601646492744901
+          ]
+        }
+      }
+    },
+    "eight": {
+      "methods": {
+        "baseline": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 358,
+          "caught": 52,
+          "detection": 0.1452513966480447,
+          "negative_groups": 132,
+          "false_alarm_groups": 1,
+          "pooled_problem_fpr": 0.007575757575757576,
+          "trajectory_fpr": 0.008264462809917356,
+          "auroc": 0.7295696938916848
+        },
+        "routing": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 358,
+          "caught": 130,
+          "detection": 0.36312849162011174,
+          "negative_groups": 132,
+          "false_alarm_groups": 1,
+          "pooled_problem_fpr": 0.007575757575757576,
+          "trajectory_fpr": 0.008264462809917356,
+          "auroc": 0.8380580820905859
+        },
+        "lookback": {
+          "n": 600,
+          "groups": 300,
+          "incorrect_trajectories": 358,
+          "caught": 51,
+          "detection": 0.1424581005586592,
+          "negative_groups": 132,
+          "false_alarm_groups": 1,
+          "pooled_problem_fpr": 0.007575757575757576,
+          "trajectory_fpr": 0.008264462809917356,
+          "auroc": 0.7819613093863983
+        }
+      },
+      "routing_minus_lookback": {
+        "diff": 0.2206703910614525,
+        "ci95": [
+          0.16666666666666666,
+          0.27778175740210126
+        ]
+      }
+    },
+    "temporalD": {
+      "methods": {
+        "baseline": {
+          "n": 1200,
+          "groups": 600,
+          "incorrect_trajectories": 347,
+          "caught": 229,
+          "detection": 0.659942363112392,
+          "negative_groups": 442,
+          "false_alarm_groups": 35,
+          "pooled_problem_fpr": 0.07918552036199095,
+          "trajectory_fpr": 0.07151230949589683,
+          "auroc": 0.9115513647374414
+        },
+        "routing": {
+          "n": 1200,
+          "groups": 600,
+          "incorrect_trajectories": 347,
+          "caught": 276,
+          "detection": 0.7953890489913544,
+          "negative_groups": 442,
+          "false_alarm_groups": 38,
+          "pooled_problem_fpr": 0.08597285067873303,
+          "trajectory_fpr": 0.07033997655334115,
+          "auroc": 0.9018821518221838
+        },
+        "lookback": {
+          "n": 1200,
+          "groups": 600,
+          "incorrect_trajectories": 347,
+          "caught": 279,
+          "detection": 0.8040345821325648,
+          "negative_groups": 442,
+          "false_alarm_groups": 21,
+          "pooled_problem_fpr": 0.04751131221719457,
+          "trajectory_fpr": 0.03985932004689332,
+          "auroc": 0.9182644066880412
+        }
+      },
+      "routing_minus_lookback": {
+        "diff": -0.008645533141210375,
+        "ci95": [
+          -0.045714285714285714,
+          0.03225806451612903
+        ]
+      }
+    }
+  },
+  "six_checker_hybrids": {
+    "baseline+guard": {
+      "n": 600,
+      "groups": 300,
+      "incorrect_trajectories": 279,
+      "caught": 271,
+      "detection": 0.9713261648745519,
+      "negative_groups": 170,
+      "false_alarm_groups": 10,
+      "pooled_problem_fpr": 0.058823529411764705,
+      "trajectory_fpr": 0.04672897196261682
+    },
+    "routing+guard": {
+      "n": 600,
+      "groups": 300,
+      "incorrect_trajectories": 279,
+      "caught": 270,
+      "detection": 0.967741935483871,
+      "negative_groups": 170,
+      "false_alarm_groups": 2,
+      "pooled_problem_fpr": 0.011764705882352941,
+      "trajectory_fpr": 0.006230529595015576
+    },
+    "lookback+guard": {
+      "n": 600,
+      "groups": 300,
+      "incorrect_trajectories": 279,
+      "caught": 273,
+      "detection": 0.978494623655914,
+      "negative_groups": 170,
+      "false_alarm_groups": 11,
+      "pooled_problem_fpr": 0.06470588235294118,
+      "trajectory_fpr": 0.04984423676012461
+    }
+  }
+}
